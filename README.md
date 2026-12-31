@@ -3,9 +3,9 @@ This is our NEWS site! Here you will get news on what videos, games and projects
 
 What we have in focus:
 
-Broken Prophecy (Beta Stages)
+Broken Prophecy (In it's beta Stages, plotwriting in progress)
 
-Mouse In Space (Still plotwriting in progress)
+Mouse In Space (Animation tests, plotwriting in progress)
 
 # Update Log
 
